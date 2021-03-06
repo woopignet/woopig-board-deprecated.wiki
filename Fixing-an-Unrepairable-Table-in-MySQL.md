@@ -3,7 +3,7 @@ https://104.238.126.227:2087/
 
 Login as **root**
 
-Find **Terminal **in the left menu
+Find **Terminal** in the left menu
 
 ```sudo service mysql stop
 
