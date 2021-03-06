@@ -1,9 +1,9 @@
 **WHM URL:**
 https://104.238.126.227:2087/
 
-Login as **root**
+Login as **_root_**
 
-Find **Terminal** in the left menu
+Find **_Terminal_** in the left menu
 
 ```sudo service mysql stop
 
